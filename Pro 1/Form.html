@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Form</title>
+        <!-- Linking external CSS file-->
+         <link rel="stylesheet" href="Form.css">
+    </head>
+    <body>
+        <h2>Registrarion Form</h2>
+        <form action="/submit" method="post">
+
+            <!--Passport Size Photo Upload At Top Right-->
+            <div class="photo-upload">
+                <img id="pic" alt="Passport photo preview" src="">
+                <label for="photo">Passport Size Photo</label>
+                <input type="file" id="photo" name="photo" accept="image/*" required>
+            </div>
+
+            <!--Personal Information-->
+            <label for="fullname">Full Name</label><br>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <!--Gender (Radio Buttons)-->
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label><br><br>
+
+            <!--Interest (Checkboxes)-->
+            <label>Interest</label><br>
+            <input for="checkbox" id="coding" name="interests" value="coding">
+            <label for="coding">Coding</label><br>
+            <input for="checkbox" id="gaming" name="interests" value="gaming">
+            <label for="gaming">Gaming</label><br>
+            <input for="checkbox" id="sports" name="interests" value="sports">
+            <label for="sports">Sports</label><br>
+
+            <!--Country (Dropdown)-->
+            <label for="country">Country:</label><br>
+            <select id="country" name="country">
+                <option value="">--Select--</option>
+                <option value="nepal">Nepal</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select><br><br>
+
+            <!--Message (Textarea)-->
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+            <!--Buttons-->
+            <input type="submit" value="Submit">
+            <input type="reset" value="reset">
+        </form>
+         <script>
+            document.getElementById("photo").addEventListener("change", function(event) {
+                 const file = event.target.files[0];
+                 if (file) {
+                     const reader = new FileReader();
+                     reader.onload = function(e) {
+                         document.getElementById("pic").src = e.target.result;
+                    };
+                        reader.readAsDataURL(file);
+                }
+            });
+        </script>
+    </body>
+</html>>

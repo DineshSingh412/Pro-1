@@ -1,0 +1,92 @@
+/* General page styling */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f4f7f8;
+    padding: 20px;
+}
+
+/* Form container */
+form {
+    background: #fff;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Input, select, textarea */
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Radio button and checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+    width: auto;
+}
+
+/* Button */
+input[type="submit"],
+input[type="reset"] {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+     background-color: #4CAF50;
+     color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+input[type="reset"] {
+    background-color: #f44336;
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background-color: #d32f2f;
+}
+
+/* Photo upload field at top right */
+.photo-upload {
+   float: right;
+   text-align: center;
+   margin-left: 20px;
+}
+
+.photo-upload img{
+    width: 100px;
+    height: 120px;
+    border: 2px solid #333;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    object-fit: cover;
+    background-color: #eee;
+}
